@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="PIXEL HUB ร้านจำหน่ายอุปกรณ์เทคโนโลยีและ Gadget สำหรับการทำงานและความบันเทิง">
+  <title>PIXEL HUB | Tech & Gadget Store</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header" id="home">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="PIXEL HUB หน้าแรก">
+        <img src="images/logo.png" alt="PIXEL HUB">
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="เปิดเมนู" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="mainNav" aria-label="เมนูหลัก">
+        <a href="#home"><img src="images/icon-home.png" alt="">หน้าแรก</a>
+        <a href="#features"><img src="images/icon-features.png" alt="">จุดเด่น</a>
+        <a href="#products"><img src="images/icon-products.png" alt="">สินค้า</a>
+        <a href="#promotion"><img src="images/icon-promotion.png" alt="">โปรโมชั่น</a>
+        <a href="#contact"><span class="contact-symbol" aria-hidden="true">✉</span>ติดต่อเรา</a>
+      </nav>
+
+      <a class="nav-cta" href="#products">เลือกซื้อสินค้า <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-label="แนะนำร้าน PIXEL HUB">
+      <img class="hero-image" src="images/banner.jpg" alt="PIXEL HUB รวมอุปกรณ์เสริมที่ช่วยให้การทำงานและความบันเทิงสะดวกยิ่งขึ้น">
+      <a class="hero-hit-area" href="#products" aria-label="เลือกช้อปสินค้า PIXEL HUB"></a>
+      <h1 class="visually-hidden">PIXEL HUB — Upgrade Your Everyday Tech</h1>
+    </section>
+
+    <section class="features section-pad" id="features">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">WHY PIXEL HUB</p>
+          <h2>เทคโนโลยีที่ใช่ <span>ในสไตล์ของคุณ</span></h2>
+          <p>เติมความสะดวกให้ทุกวัน ด้วย Gadget ที่คัดสรรมาเพื่อไลฟ์สไตล์ยุคดิจิทัล</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <div class="feature-icon"><span class="feature-mark">✓</span></div>
+            <h3>เลือกง่าย ใช้สะดวก</h3>
+            <p>รวมอุปกรณ์เสริมที่ตอบโจทย์การใช้งานในชีวิตประจำวัน</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon"><span class="feature-mark">✦</span></div>
+            <h3>ดีไซน์ทันสมัย</h3>
+            <p>ไอเทมเรียบเท่ เข้ากับโต๊ะทำงานและอุปกรณ์คู่ใจ</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon"><span class="feature-mark">↗</span></div>
+            <h3>คุ้มค่าในทุกวัน</h3>
+            <p>เพิ่มประสบการณ์การทำงานและความบันเทิงให้ลงตัว</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="products section-pad" id="products">
+      <div class="container">
+        <div class="section-heading heading-row">
+          <div>
+            <p class="eyebrow">FEATURED PRODUCTS</p>
+            <h2>แกดเจ็ต<span>แนะนำ</span></h2>
+            <p>ไอเทมชิ้นเล็กที่ช่วยให้วันของคุณสะดวกกว่าเดิม</p>
+          </div>
+          <span class="product-count">2 PRODUCTS</span>
+        </div>
+
+        <div class="product-grid">
+          <article class="product-card">
+            <a class="product-photo" href="#contact" aria-label="สอบถามหูฟังไร้สาย">
+              <img src="images/product-01.jpg" alt="หูฟังไร้สายพร้อมเคสชาร์จสีขาว">
+              <span class="product-tag">BEST PICK</span>
+            </a>
+            <div class="product-info">
+              <p class="product-type">AUDIO / WIRELESS</p>
+              <h3>Wireless Earbuds</h3>
+              <p class="product-description">หูฟังไร้สาย ดีไซน์มินิมอล พกพาสะดวก เหมาะกับเพลงและการใช้งานทุกวัน</p>
+              <div class="product-bottom">
+                <strong>฿599</strong>
+                <button class="button button-small add-cart" type="button" data-product="Wireless Earbuds">สนใจสินค้า <span>＋</span></button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <a class="product-photo" href="#contact" aria-label="สอบถามแท่นวางโทรศัพท์">
+              <img src="images/product-02.jpg" alt="แท่นวางโทรศัพท์อะลูมิเนียมสีเงิน">
+              <span class="product-tag">WORK ESSENTIAL</span>
+            </a>
+            <div class="product-info">
+              <p class="product-type">DESK ACCESSORY</p>
+              <h3>Aluminum Phone Stand</h3>
+              <p class="product-description">แท่นวางโทรศัพท์อะลูมิเนียม ปรับมุมได้ พับเก็บง่าย เหมาะกับโต๊ะทำงาน</p>
+              <div class="product-bottom">
+                <strong>฿299</strong>
+                <button class="button button-small add-cart" type="button" data-product="Aluminum Phone Stand">สนใจสินค้า <span>＋</span></button>
+              </div>
+            </div>
+          </article>
+        </div>
+        <p class="cart-status" id="cartStatus" role="status" aria-live="polite">เลือกสินค้าที่สนใจเพื่อส่งข้อความสอบถาม</p>
+      </div>
+    </section>
+
+    <section class="promotion section-pad" id="promotion">
+      <div class="container promotion-layout">
+        <div class="promotion-art">
+          <img src="images/promotion.png" alt="โปรโมชั่นชุดหูฟังไร้สายพร้อมแท่นวางโทรศัพท์ ราคาเพียง 799 บาท">
+        </div>
+        <div class="promotion-copy">
+          <p class="eyebrow">LIMITED OFFER</p>
+          <h2>อัปเกรดความสะดวก<br><span>ในเซ็ตเดียว</span></h2>
+          <p>ซื้อ Earbuds พร้อม Phone Stand ในราคาพิเศษ เหมาะทั้งทำงาน เรียน และพักผ่อน</p>
+          <div class="promo-price"><span>เพียง</span><strong>฿799</strong><del>฿898</del></div>
+          <a class="button button-primary" href="#contact">รับโปรโมชั่นนี้ <span>→</span></a>
+          <small>*ราคาและโปรโมชั่นเป็นไปตามภาพประชาสัมพันธ์ที่ได้รับ</small>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section-pad" id="contact">
+      <div class="container contact-inner">
+        <div>
+          <p class="eyebrow">LET'S CONNECT</p>
+          <h2>พร้อมอัปเกรด<br><span>แกดเจ็ตคู่ใจแล้วหรือยัง?</span></h2>
+          <p>สนใจสินค้าหรือโปรโมชั่น ติดต่อ PIXEL HUB เพื่อสอบถามรายละเอียดเพิ่มเติม</p>
+        </div>
+        <a class="button button-light" href="mailto:hello@pixelhub.example?subject=สอบถามสินค้า%20PIXEL%20HUB">ติดต่อสอบถาม <span>↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="footer-brand" href="#home"><img src="images/logo.png" alt="PIXEL HUB"></a>
+      <p>© <span id="currentYear"></span> PIXEL HUB. TECH &amp; GADGET STORE.</p>
+      <a href="#home" class="back-top">กลับด้านบน ↑</a>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
